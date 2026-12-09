@@ -1366,5 +1366,22 @@
       "poster": "/gifs/videorc/working.jpg",
       "width": 640
     }
+  },
+  {
+    "file": "/gifs/x-doubt.gif",
+    "height": 640,
+    "poster": "/gifs/x-doubt.jpg",
+    "slug": "x-doubt",
+    "tags": [
+      "x-doubt",
+      "doubt",
+      "suspicious",
+      "skeptical",
+      "meme",
+      "detective",
+      "press-x"
+    ],
+    "title": "X Doubt",
+    "width": 640
   }
 ]

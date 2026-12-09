@@ -210,6 +210,10 @@ export const PROMPTS: Record<string, string> = {
     "Both eyes start open. He winks once with his left eye only: the left eye closes, then opens again. His right eye stays wide open the whole time and never blinks. One single wink. Closed-mouth sly smile. Mouth stays closed. Locked camera, no zoom.",
   working:
     "The orc types on the laptop, fingers moving, screen glow on his face, a focused blink. Locked camera.",
+  // Grok Imagine via Cursor's GenerateVideo, trimmed to 3.5 s plus a 0.7 s hold. The X button and
+  // "Doubt" are drawn in post with Pillow and pop in at 2.2 s, as the squint lands.
+  "x-doubt":
+    "Static shot on a tripod. The orc detective in the brown fedora stays in exactly the same spot on the left side of the picture, the same size, for the whole clip; the dark empty office on the right side of the picture stays dark and empty. For the first second he looks straight at the viewer with a calm, neutral face. Then, over about one second, his eyes narrow into a doubtful, skeptical side-squint: both eyelids lower halfway, his eyes glance a little to the side, his left eyebrow rises while his right eyebrow presses down, and his chin lifts a tiny bit so his head tilts back slightly. His face stays turned toward the viewer. He then holds that suspicious, unconvinced squint completely still until the end. His mouth stays closed, no talking, no smile. He is an orc, not a human: his two big white tusks stay clearly visible the whole time. His fedora, its dark band, his tusks, his face, his red tie, white collar and brown suit stay exactly the same. No text, no captions, no effects. Locked camera: the camera never moves, no zoom, no push-in, no pan, no dolly, no cut.",
 };
 
 // Videorc versions: the dark, photoreal cyber orc. Each still is generated from scratch, so its motion prompt is its own.
